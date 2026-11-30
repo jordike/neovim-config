@@ -1,6 +1,5 @@
 return {
     'saghen/blink.cmp',
-    version = '1.*',
     dependencies = {
         'folke/lazydev.nvim',
         'L3MON4D3/LuaSnip',
