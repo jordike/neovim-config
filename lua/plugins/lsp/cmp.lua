@@ -1,11 +1,15 @@
 return {
     'saghen/blink.cmp',
     dependencies = {
+        'saghen/blink.lib',
         'folke/lazydev.nvim',
         'L3MON4D3/LuaSnip',
         'brenoprata10/nvim-highlight-colors',
     },
     event = 'InsertEnter',
+    build = function()
+        require('blink.cmp').build():pwait()
+    end,
     opts = {
         completion = {
             list = {

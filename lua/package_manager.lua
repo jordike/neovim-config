@@ -15,12 +15,15 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require('lazy').setup({
-    import = 'plugins',
+    spec = {
+        { import = 'plugins' },
+    },
     install = {
         missing = true,
     },
     checker = {
         enabled = true,
+        frequency = 60 * 60 * 24,
     },
     defaults = {
         lazy = true,

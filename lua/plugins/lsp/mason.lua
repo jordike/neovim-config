@@ -9,7 +9,7 @@ return {
         'MasonInstall',
         'MasonUpdate',
     },
-    event = 'BufReadPre',
+    event = 'VeryLazy',
     config = function()
         require('mason').setup()
 

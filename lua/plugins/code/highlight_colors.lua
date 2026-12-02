@@ -1,6 +1,6 @@
 return {
     'brenoprata10/nvim-highlight-colors',
-    event = 'BufReadPost',
+    event = 'VeryLazy',
     opts = {
         render = 'virtual',
         virtual_symbol = '■',

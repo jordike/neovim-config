@@ -1,6 +1,6 @@
 return {
     'rachartier/tiny-inline-diagnostic.nvim',
-    event = 'BufReadPost',
+    event = 'VeryLazy',
     config = function()
         require('tiny-inline-diagnostic').setup({
             preset = 'classic',
